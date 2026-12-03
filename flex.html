@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .f{
+            display:flex;
+        }
+        .a{background-color: red;
+            display:block;
+            width:100px;
+        
+        }
+        .z{
+            width:50px;
+            height: 25px;
+        }
+        .b{background-color: greenyellow; order:1}
+        .c{background-color: blue;}
+        .d{background-color: greenyellow; width:100px;order:3}
+        .e{background-color: blue; width:100px;}
+        @media only screen and (max-width:1100px)
+        {
+            body{
+                background-color:red;
+            }
+        }
+       @media only screen and (max-width:900px)
+        {
+            body{
+                background-color:blue;
+            }
+        }
+         @media only screen and (max-width:600px)
+        {
+            body{
+                background-color:green;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <picture>
+        <source srcset="BMW2.jpg" media= "(max-width:600px)">
+        <source srcset="BMW.jpg"  media = "(max-width:1500px)">
+        <source srcset="download.jpg">
+        <img src="BMW2.jpg" alt="bmw">
+    </picture>
+
+    <div class="f">
+    <div class="a">1
+        <div class="z b">1a</div>
+        <div class="z c">2b</div>
+    </div>
+    <div class="d">2</div>
+    <div class="e">3</div>
+    </div>
+</body>
+</html>
